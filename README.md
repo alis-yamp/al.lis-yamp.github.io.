@@ -1,2 +1,2 @@
-# al.lis-yamp.github.io.
+# alis-yamp.github.io.
 Мое личное портфолио
